@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Velora Dispatch Services</title>
+  <link rel="icon" href="data:;base64,iVBORw0KGgo="> 
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f7fbff; --nav:#06263a; --accent:#0ea5a0; --accent-2:#ff7a00; --card:#ffffff; --muted:#617183;
+    }
+    *{box-sizing:border-box}
+    body{font-family:'Open Sans',system-ui,Segoe UI,Roboto,Arial; margin:0; color:#102c3a; background:var(--bg);}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .logo{display:flex;align-items:center;gap:12px}
+    .brand{font-family:'Montserrat',sans-serif;font-weight:700;color:var(--nav);letter-spacing:1px}
+    .tag{font-size:13px;color:var(--muted)}
+    nav a{margin-left:18px;text-decoration:none;color:var(--nav);font-weight:600}
+
+    .hero{display:grid;grid-template-columns:1fr 480px;gap:28px;align-items:center;margin-top:18px}
+    .hero .eyebrow{color:var(--accent);font-weight:700;margin-bottom:10px}
+    h1{font-family:'Montserrat',sans-serif;font-size:36px;margin:6px 0 12px}
+    p.lead{color:var(--muted);line-height:1.6}
+    .cta{display:inline-block;margin-top:14px;padding:12px 18px;background:var(--accent-2);color:white;border-radius:8px;text-decoration:none;font-weight:700}
+
+    .card{background:var(--card);border-radius:12px;padding:18px;box-shadow:0 6px 20px rgba(9,30,45,0.06)}
+    .hero-img{width:100%;height:320px;border-radius:12px;object-fit:cover}
+
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:28px 0}
+    .feature h3{margin:8px 0}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+
+    .about{display:flex;gap:22px;align-items:center;margin-top:30px}
+    .about p{line-height:1.6;color:var(--muted)}
+
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+    label{display:block;font-weight:600;margin-bottom:6px}
+    input,textarea{width:100%;padding:10px;border:1px solid #e3eef2;border-radius:8px;font-size:14px}
+    .btn{background:var(--accent);color:white;padding:10px 14px;border:none;border-radius:8px;font-weight:700;cursor:pointer}
+
+    footer{margin-top:40px;padding:18px 0;color:var(--muted);font-size:14px;text-align:center}
+
+    /* responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      .features{grid-template-columns:1fr}
+      .services{grid-template-columns:1fr}
+      .contact-grid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <div style="width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;color:white;font-weight:800;font-family:'Montserrat';">V</div>
+        <div>
+          <div class="brand">VELORA DISPATCH SERVICES</div>
+          <div class="tag">Driven by Trust. Delivering with Precision.</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section id="home" class="hero">
+      <div>
+        <div class="eyebrow">Professional Dispatching</div>
+        <h1>Reliable Dispatch Services for Owner-Operators & Small Fleets</h1>
+        <p class="lead">Velora manages your loads, routes, and paperwork — so you can focus on driving. With 24/7 support, competitive rate negotiation, and real-time tracking, we keep your business moving and your trucks loaded.</p>
+        <a class="cta" href="#contact">Get a Free Consultation</a>
+
+        <div class="features">
+          <div class="card feature">
+            <strong>24/7 Support</strong>
+            <h3>Always on</h3>
+            <p>Round-the-clock dispatcher access so your operation never stops.</p>
+          </div>
+          <div class="card feature">
+            <strong>Rate Negotiation</strong>
+            <h3>Maximize Earnings</h3>
+            <p>We negotiate top rates and reduce empty miles to boost profits.</p>
+          </div>
+          <div class="card feature">
+            <strong>Paperwork</strong>
+            <h3>Hassle-Free Admin</h3>
+            <p>We handle confirmations, PODs, invoices, and compliance.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img class="hero-img" src="https://images.unsplash.com/photo-1502877338535-766e1452684a?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=5b8f3c6a2a26f0c0c1c8e1b3d3a6ad8f" alt="trucks on highway">
+        <div style="display:flex;justify-content:space-between;margin-top:12px;align-items:center">
+          <div>
+            <div style="font-weight:700">Trusted Dispatch</div>
+            <div style="color:var(--muted)">Dedicated dispatcher for every driver</div>
+          </div>
+          <a class="cta" href="#contact">Start Now</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2 style="margin-top:36px;font-family:'Montserrat'">Our Services</h2>
+      <div class="services">
+        <div class="card">
+          <h3>Full Dispatch Service</h3>
+          <p>End-to-end dispatching: load searching, broker communications, and settlements.</p>
+        </div>
+        <div class="card">
+          <h3>Load Planning & Tracking</h3>
+          <p>Optimized routes and live tracking to keep drivers on schedule.</p>
+        </div>
+        <div class="card">
+          <h3>Compliance & Paperwork</h3>
+          <p>We handle rate confirmations, PODs, invoices, and broker settlements.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <img src="https://images.unsplash.com/photo-1519744792095-2f2205e87b6f?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=8d0f0e2c6f8b2b6b4d23a0fae5d5f3c1" alt="team" style="width:360px;border-radius:12px;object-fit:cover">
+      <div>
+        <h2 style="font-family:'Montserrat'">About Velora</h2>
+        <p>Velora was founded on a commitment to service and reliability. We partner with owner-operators and small fleets to provide consistent load opportunities and dependable dispatch support. Our mission is to empower drivers with efficient dispatching and help small fleets scale with confidence.</p>
+        <p><strong>Mission:</strong> Empower drivers with reliable dispatch support and consistent load opportunities.<br><strong>Vision:</strong> Be the most trusted dispatch partner for small trucking businesses.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 style="font-family:'Montserrat';margin-top:36px">Contact Us</h2>
+      <div class="card contact-grid">
+        <div>
+          <p style="margin:0 0 8px">Have questions or want to start dispatching with Velora? Send us a message or book a free consultation.</p>
+          <p style="margin:8px 0"><strong>Email:</strong> <a href="mailto:rahul@veloradispatch.com">rahul@veloradispatch.com</a></p>
+          <p style="margin:8px 0"><strong>Phone/WhatsApp:</strong> +91-XXXXXXXXXX</p>
+          <p style="margin:8px 0"><strong>Office:</strong> Mumbai, India</p>
+          <div style="margin-top:12px">
+            <a class="cta" href="mailto:rahul@veloradispatch.com?subject=Velora%20Consultation">Email Us</a>
+          </div>
+        </div>
+
+        <div>
+          <form onsubmit="event.preventDefault(); sendMail();">
+            <label for="name">Name</label>
+            <input id="name" placeholder="Your name" required>
+            <label for="company" style="margin-top:8px">Company</label>
+            <input id="company" placeholder="Company (optional)">
+            <label for="phone" style="margin-top:8px">Phone</label>
+            <input id="phone" placeholder="Phone or WhatsApp" required>
+            <label for="message" style="margin-top:8px">Message</label>
+            <textarea id="message" rows="4" placeholder="How can we help?" required></textarea>
+            <div style="margin-top:10px;display:flex;gap:10px">
+              <button class="btn" type="submit">Send Message</button>
+              <a class="btn" href="mailto:rahul@veloradispatch.com" style="background:transparent;color:var(--nav);border:1px solid #e6f3f2;text-decoration:none;display:inline-flex;align-items:center">Email Direct</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © 2025 Velora Dispatch Services. Driven by Trust. Delivering with Precision.
+    </footer>
+  </div>
+
+  <script>
+    function sendMail(){
+      const name = document.getElementById('name').value;
+      const phone = document.getElementById('phone').value;
+      const company = document.getElementById('company').value;
+      const message = document.getElementById('message').value;
+      const subject = encodeURIComponent('Velora - New Inquiry from ' + name);
+      const body = encodeURIComponent('Name: '+name+'\nCompany: '+company+'\nPhone: '+phone+'\n\nMessage:\n'+message);
+      const mailto = 'mailto:rahul@veloradispatch.com?subject='+subject+'&body='+body;
+      window.location.href = mailto;
+    }
+  </script>
+</body>
+</html>
